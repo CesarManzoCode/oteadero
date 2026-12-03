@@ -6,6 +6,14 @@ La corrección no se afirma: se mide. Cada resultado del motor se compara con un
 
 Lo que el proyecto no demuestra está en [LIMITATIONS.md](LIMITATIONS.md). El diseño y sus decisiones están en [vault/CONTRACT.md](vault/CONTRACT.md) y las fuentes en [vault/RESEARCH.md](vault/RESEARCH.md).
 
+<p align="center"><img src=".github/media/oteadero-oraculo.webp" alt="Ventanas recalculadas por el oráculo sin diferencias, también tras kill -9 y un log truncado; el peor error relativo de cuantil contra su cota; y las simulaciones sembradas con fallas." width="100%"></p>
+
+<sub>El oráculo, los cuantiles y la simulación, de <code>scripts/crit_windows.py</code>, <code>crit_recovery.py</code>, <code>crit_quantiles.py</code> y <code>crit_sim_sweep.py</code> · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/oteadero">portafolio</a>.</sub>
+
+<p align="center"><img src=".github/media/oteadero-flujo.webp" alt="El camino de un evento: ingesta, log con fsync, ventanas de tiempo de evento, evaluadores replicados y notificar una vez; en paralelo, el oráculo solo lee el log crudo." width="100%"></p>
+
+<sub>El camino de un evento, como lo documenta este repositorio · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/oteadero">portafolio</a>.</sub>
+
 ## Uso
 
 Requisitos: Go 1.27, Python 3.14, make. Sin root y sin dependencias externas.
